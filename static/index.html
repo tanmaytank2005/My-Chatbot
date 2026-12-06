@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Jarvis AI Assistant</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <header class="header">
+        <div class="brand">
+            <div class="logo">J</div>
+            <div>
+                <h2>JARVIS</h2>
+                <small>Your Personal AI Assistant</small>
+            </div>
+        </div>
+
+        <button id="themeBtn" class="theme-btn">
+            ☀️ / 🌙
+        </button>
+    </header>
+
+    <main class="chat-container">
+
+        <div class="welcome" id="welcome">
+            <div class="big-logo">J</div>
+            <h1>Hello, I'm Jarvis.</h1>
+            <p>Your personal AI assistant. How can I help you today?</p>
+        </div>
+
+        <div id="chatMessages" class="messages"></div>
+
+    </main>
+
+    <footer class="input-area">
+
+        <form id="chatForm">
+
+            <textarea
+                id="userInput"
+                placeholder="Message Jarvis..."
+                rows="1"
+                required
+            ></textarea>
+
+            <button type="submit" id="sendBtn">
+                ➤
+            </button>
+
+        </form>
+
+        <p>Jarvis AI can make mistakes. Verify important information.</p>
+
+    </footer>
+
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
